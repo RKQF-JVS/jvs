@@ -162,7 +162,7 @@ https://www.bilibili.com/video/BV15e411u7wQ?share_source=copy_web&vd_source=84d5
 
 ### 技术交流与商务支持
 
-<img width="203" height="341" alt="微信图片_20261222085931_141_98" src="https://github.com/user-attachments/assets/bbe6e4ea-660b-4c50-866f-890d94cc6fd0" />
+<img width="217" height="347" alt="微信图片_20261229090609_143_98" src="https://github.com/user-attachments/assets/4bafc3fb-c156-45b8-a1ad-32b17a9fdc0c" />
 
 
 
